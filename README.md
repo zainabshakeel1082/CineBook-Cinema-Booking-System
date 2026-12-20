@@ -51,13 +51,15 @@ python cinema_system.py --selftest
 ## Screenshots
 
 ### Login
-![Login](screenshots/login.png)
+![Login](<img width="1286" height="648" alt="login_page" src="https://github.com/user-attachments/assets/b0c22ccf-10ab-418c-8477-61610a4fecd2" />)
 
 ### Customer Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](<img width="1366" height="707" alt="Dashboard" src="https://github.com/user-attachments/assets/176a5a38-808e-407b-b474-2ba2f1a7065b" />
+)
 
 ### Priority Waitlist (Min-Heap)
 Waiters are ordered by tier (Platinum > Gold > Silver > Regular), then by join time.
-![Waitlist](screenshots/waitlist.png)
+![Waitlist](<img width="1366" height="704" alt="sets_arrangemnt" src="https://github.com/user-attachments/assets/b2f20746-fb3c-480a-84ed-d2e5df06b101" />
+)
 ## Author
 Zainab Shakeel - BS Computer Science, Jinnah University for Women
