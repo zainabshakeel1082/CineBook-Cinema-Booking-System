@@ -49,9 +49,15 @@ python cinema_system.py --selftest
 - Customer: `aisha` / `pass123`
 
 ## Screenshots
-![Login](screenshots/login.png)
-![Seat selection](screenshots/seats.png)
-![Admin dashboard](screenshots/dashboard.png)
 
+### Login
+![Login](screenshots/login.png)
+
+### Customer Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Priority Waitlist (Min-Heap)
+Waiters are ordered by tier (Platinum > Gold > Silver > Regular), then by join time.
+![Waitlist](screenshots/waitlist.png)
 ## Author
 Zainab Shakeel - BS Computer Science, Jinnah University for Women
